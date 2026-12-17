@@ -1,3 +1,5 @@
+<p align="center"
+
 ![](https://64.media.tumblr.com/bd139278f2afc7a064ef2caeb24e277c/38af75492cd0b123-9b/s250x400/e0bde676e55675b6000002287655fd18380f588c.gifv)![](https://64.media.tumblr.com/af9c44c5eb9851f4e5c71dd213ae849d/86a8a05640e1f837-91/s250x400/b525e433491b5a41ce8cb9331f8a7367bc4f6a45.gifv)![](https://64.media.tumblr.com/86260e05a25195fb41e467a26b4605b7/20f5f5e8d318df97-0d/s250x400/77cfceae09998f659ae9b4d1c89a3d9847385b70.gifv)![](https://64.media.tumblr.com/0dfad85f91a1e143d88435512f90b000/20f5f5e8d318df97-79/s250x400/7dadd6a26b89cc652b477abbfed2089f1e156b03.gifv)![](https://64.media.tumblr.com/d61ccf7efc53912a4868b1ba4c8b99c5/910c764478d1f49a-3d/s400x600/2e490175a798a25a495b64ccdd4613a35b8c3806.gifv)![](https://64.media.tumblr.com/212d01dce368d6c2c722f79819d20663/b8e752d355f8eb8b-5a/s250x400/43f112acab3070768ccf65e3dd19ea12e6aa7fdb.gifv)![](https://64.media.tumblr.com/0477c307bc37d523430d71af2d3a4483/b8e752d355f8eb8b-8e/s250x400/4007bf77a2578a4cffe689d77ad86d49de1d4b75.gifv)![](https://64.media.tumblr.com/5c4813ccec4476cc1d3c4aff7c8cbf3f/b8e752d355f8eb8b-31/s250x400/35a54bd6a100d1ed81543f54ffeef2f988600a83.gifv)![](https://64.media.tumblr.com/9e2b507a25b14918464ffc5f86770b74/8f255f6f21ca57e5-8a/s400x600/5ea6dca5aadd14b3d7f3d1cb2c667169454e0d0a.gifv)![](https://64.media.tumblr.com/655e88f67aaef7f34dfa26e6230b010e/fb1236ad73b4c91e-b5/s250x400/2ba25714a171fcdf458d50cc675ee6e86619ab39.gifv)![](https://64.media.tumblr.com/0750c769db9056407b510780e4fc27c3/34d3f009f9ae675f-e1/s250x400/5f3685db054503cac4d4624490b72c047b9b2360.gifv)![](https://64.media.tumblr.com/b758b0da19407e04bffeb8aa8f1b5da8/ebf39d87b3c8d6e5-2f/s250x400/d9a6930e036896dc8daedb2c8313450d0854eec3.gifv)![](https://64.media.tumblr.com/8b57f40f6344ee9f114212ec60532a81/29ef3513ac0fb9e7-c7/s250x400/d0761b06cf847a2ead86547225f8cba3d973d6ad.gifv)![](https://64.media.tumblr.com/8136d5f7f9fb8ff852c20256ee75d88e/86a8a05640e1f837-4a/s250x400/372d125298f90ad23c36ee37fe0ba3943ce0bf73.gifv)![](https://64.media.tumblr.com/01b4cedce1803ef50ee8268c240c8b99/730fc11954e0a0a3-48/s250x400/9386397779b951fd60651b05461833f98258eeff.gifv)
 <p align="center"
   
@@ -17,7 +19,7 @@
 [ > Vriska: ...Or Repris?](https://repris.org/8ball)
 <p align="center"
 
-![](https://cdn.beyondcanon.com/assets/story/homestuck-beyond-canon/panels/1190.png)![](https://files.catbox.moe/j26lxs.jpg)
+![](https://files.catbox.moe/ctorey.jpg)![](https://files.catbox.moe/rwfy12.png)
 <p align="center"
 
 she tryna ignore it 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭
