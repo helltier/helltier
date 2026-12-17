@@ -14,10 +14,6 @@ she tryna ignore it 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭
   
 ![](https://64.media.tumblr.com/eca56a8eb22e4ece2eadcd563625cb78/0de829918baf6867-5b/s1280x1920/00d08385a799f21ca7820b96312a7d13d1cee831.gifv)
 <p align="center"
-
-![](https://files.catbox.moe/3khr93.gif)
-
-<p align="center"
   
 [ > Vriska: Open Atabook.](https://hater.atabook.org/) 
 <p align="center"
