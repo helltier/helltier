@@ -6,6 +6,12 @@
 ![](https://64.media.tumblr.com/5d5c1cc8f85ed2e205383b59a8a540e5/29ef3513ac0fb9e7-0b/s250x400/cffdcb9da81b10f7235a9a2cfea98cbe3ea5367e.gifv)![](https://64.media.tumblr.com/f3af2eb478d4b6359cfd2ef52fdf11ad/fb1236ad73b4c91e-b5/s100x200/2248fef9fbe7eaabc391a50c833dc1191f2254c8.gifv)![](https://64.media.tumblr.com/f209c53c6ee21bad5cbf474ba519572e/20f5f5e8d318df97-d5/s100x200/2092b65b028b58cad48dd3d162959ae508c5c7e5.gifv)![](https://64.media.tumblr.com/b469a76a928f7de7b4255266fc7258cf/20f5f5e8d318df97-86/s100x200/68449ab4cb44b9496422170490e00867044641a6.pnj)![](https://64.media.tumblr.com/327b22e3530215575395b36099cf31f4/697f48e5153436e1-be/s100x200/c4bdfc458fc848d23ccddd162c43ab33f5b0694e.gifv)![](https://64.media.tumblr.com/e86e5b4c1f4549dd157cdf64e214a812/29ef3513ac0fb9e7-a2/s250x400/0fe46349481a91c41719824ea287074de015e551.pnj)![](https://64.media.tumblr.com/87850f355139192713e0a9580abaae2e/20f5f5e8d318df97-c5/s100x200/c761a53e8915eb95f624547e11ad7fe199afd797.gifv)![](https://64.media.tumblr.com/5628b420908d42f957d27921a0603c62/20f5f5e8d318df97-68/s100x200/c0e00a128f56eed3bfb9abadc0fe3401b25eca71.gifv)![](https://64.media.tumblr.com/eb8281d7fbfc82732482187b5d180a30/20f5f5e8d318df97-d6/s100x200/f5e5e05da4502cda4d9e1664379a3871754cc8a4.gifv)![](https://64.media.tumblr.com/fca6736dcc2f08473d089947acbbe7fc/29ef3513ac0fb9e7-f5/s250x400/7d11baae1a43e68dcb52f7cd88bd9bd1e4308e08.gifv)![](https://64.media.tumblr.com/36c7f61a2092400538c70fffdb42f6d6/fb1236ad73b4c91e-37/s250x400/bf894bdad88456efa9a7d59cdae4fb3435b8036e.pnj)![](https://64.media.tumblr.com/05c61a29c41e1e3c26d36fa32931dbe2/20f5f5e8d318df97-85/s100x200/d83ad80a401e71a45dc52f91fdc2a11a96d2e54a.gifv)![](https://64.media.tumblr.com/b7c2444d356b74abae66a5dcf788960a/fb1236ad73b4c91e-09/s100x200/86caf009b220131965dac8d350b948139405e586.jpg)![](https://64.media.tumblr.com/31a4a6d9d8caf93e89173c8131853c3a/fb1236ad73b4c91e-bc/s250x400/037edab30d42b6b177eb35e58860227b748f91c6.gifv)![](https://64.media.tumblr.com/a634336950e14d657b0d230e0072674d/fb1236ad73b4c91e-17/s100x200/f8bded36f74c5142bcf7135b2ba86248fbb49394.jpg)![](https://64.media.tumblr.com/7466cd1bb00e0c7ed99952e0ba41c8b8/43dbdd76c273253c-cc/s100x200/b6b29378b8593420911ca1d0c45b349a87937836.gifv)![](https://64.media.tumblr.com/735394efbb18a842a262c7c07469ce0a/fb1236ad73b4c91e-dd/s100x200/0661812291e9eac224159cb65c9f8720986f4c6c.pnj)
 <p align="center"
   
+![](https://files.catbox.moe/ctorey.jpg)![](https://files.catbox.moe/rwfy12.png)
+<p align="center"
+
+she tryna ignore it 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭
+<p align="center"
+  
 ![](https://64.media.tumblr.com/eca56a8eb22e4ece2eadcd563625cb78/0de829918baf6867-5b/s1280x1920/00d08385a799f21ca7820b96312a7d13d1cee831.gifv)
 <p align="center"
 
@@ -19,7 +25,3 @@
 [ > Vriska: ...Or Repris?](https://repris.org/8ball)
 <p align="center"
 
-![](https://files.catbox.moe/ctorey.jpg)![](https://files.catbox.moe/rwfy12.png)
-<p align="center"
-
-she tryna ignore it 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭
