@@ -16,6 +16,6 @@ she tryna ignore it 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭
   
 [ > Vriska: Open Atabook.](https://hater.atabook.org/) 
   
-[ > Vriska: ...Or Check Your Info?](https://fluffle.cc/shotgunkiss)
+[ > Vriska: ...Or Check Your Info?](https://fluffle.cc/shotgunning)
 
 
