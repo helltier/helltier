@@ -1,8 +1,8 @@
 <p align="center"
   
-<img src="https://files.catbox.moe/kibica.png" width="300">  
+![](https://files.catbox.moe/kibica.png)
 <p align="center"
 
-[atabook](https://hater.atabook.org/) [info](https://fluffle.cc/shotgunning)
+[info](https://fluffle.cc/shotgunning) [atabook](https://hater.atabook.org/)
 <p align="center"
 
