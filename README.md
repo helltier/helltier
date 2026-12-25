@@ -3,6 +3,6 @@
 ![](https://files.catbox.moe/kibica.png)
 <p align="center"
 
-[info](https://fluffle.cc/shotgunning) [atabook](https://hater.atabook.org/)
+[![](https://files.catbox.moe/jclx5s.png)](https://fluffle.cc/shotgunning)
 <p align="center"
 
