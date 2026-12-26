@@ -3,7 +3,7 @@
 ![](https://files.catbox.moe/kibica.png)
 <p align="center"
   
-<br>  <details><summary>  
+<br>  <details><summary>𝗰ℓı𝗰𝗸 ო𝗲 ⁠♡
   
 </summary> <br>
 <p align="center"
